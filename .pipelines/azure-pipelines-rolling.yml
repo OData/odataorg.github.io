@@ -17,6 +17,14 @@ pr:
     include:
     - master
 
+schedules:
+- cron: "0 2 * * Sat"
+  displayName: Weekly rolling build
+  branches:
+    include:
+    - master
+  always: true
+
 resources:
   repositories:
   - repository: self
